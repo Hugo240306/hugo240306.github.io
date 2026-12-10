@@ -1,0 +1,1 @@
+document.getElementById('copy').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText('suarezbarreirohugo@gmail.com').then(function(){b.textContent='¡Copiado!';setTimeout(function(){b.textContent='Copiar'},1500)},function(){b.textContent='Cópialo a mano'})}catch(e){b.textContent='Cópialo a mano'}});
